@@ -1,0 +1,274 @@
+/*
+
+
+
+
+    Global Styles
+
+
+
+
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    width: 100vw;
+    height: 100vh; 
+}
+
+/*
+
+
+    Container 
+
+
+*/
+
+main{
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+    max-width: fit-content;
+    margin: 0 auto;
+    /* background-color: slateblue; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+/*
+
+
+    Todo Tracker
+
+
+*/
+
+
+.todo-tracker {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin: 0 auto;
+    text-align: center;
+    width: 300px;
+    height: 150px;
+}
+
+.completed-subheading { 
+    text-align: start;
+    font-style: italic;
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+
+/*
+
+
+
+    task-counter
+
+
+
+*/
+
+.task-counter{
+    width: 80px;
+    height: 80px;
+    background-color: rgb(63, 218, 218);
+    /* background-color: red; */
+    font-weight: 600;
+    font-size: 1.5rem;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.spacer{
+    padding: 3px; 
+}
+
+/*
+
+
+    add-todo-field
+
+
+*/
+
+.add-todo-field{
+    display: flex;
+    gap: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1.5rem auto;
+}
+
+.add-todo-field i{
+    background-color: rgb(91, 230, 230);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    font-size: 1.5rem;
+}
+
+.add-todo-field input { 
+    width: fit-content;
+    border: 1px solid gray;
+    border-radius: 30px;
+    padding: 10px;
+}
+
+.add-todo-field i:hover{
+    cursor: pointer;
+}
+
+.add-todo-field i:active{
+    transform: scale(95%);
+    transition: all;
+    animation-duration: .2;
+}
+
+.add-todo-field button { 
+    border-radius: 100%;
+    border: none;
+}
+
+
+/*
+
+
+    all-tasks
+
+
+*/
+
+.all-tasks-container{
+    width: 100%;
+    /* background-color: salmon; */
+    min-height: 350px;
+    padding: 10px;
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: auto;
+    padding-bottom: 1rem;
+}
+
+.all-tasks-container ul { 
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.all-tasks-container ul li {
+    list-style: none;
+    width: 100%;
+}
+
+.task-element{
+    display: flex;
+    justify-content: space-between;
+    padding: .8rem 1rem;
+    border: 1px solid rgb(41, 41, 41);
+    border-radius: 8px;
+}
+
+.task-element-icons { 
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    color: rgb(66, 66, 66);
+}
+
+.task-element-icons:hover{
+    cursor: pointer;
+}
+
+.complete-task{
+    color: rgb(37, 177, 37);    
+}
+
+.complete-task:hover {
+        color: rgb(1, 119, 1);
+}
+
+.complete-task:active{
+    transform: scale(.90);
+}
+
+.delete-task{
+    color: rgb(236, 60, 60)
+}
+
+.delete-task:hover{
+    color: red;
+}
+
+.delete-task:active{
+    transform: scale(.90);
+}
+
+.done { 
+    text-decoration: line-through;
+}
+
+.inline-form{
+    display: inline;
+    margin: 0;
+}
+
+.inline-form button {
+    border: none;
+}
+
+/*
+
+
+    clear-task
+
+
+*/
+
+.clear-tasks{
+    background-color: rgb(190, 29, 29);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 70px;
+    margin: 15px auto;
+}
+
+.clear-tasks:hover {
+    background-color: rgb(223, 14, 14);
+    cursor: pointer;
+}
+
+.clear-tasks:active {
+    transform: scale(.95);
+}
